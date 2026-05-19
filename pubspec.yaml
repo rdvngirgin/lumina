@@ -1,0 +1,43 @@
+name: lumina_flutter
+description: A premium candy-style mobile puzzle game.
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.1
+  shared_preferences: ^2.2.2
+  audioplayers: ^5.2.1
+  animate_do: ^3.3.4
+  flutter_animate: ^4.5.0
+  google_fonts: ^6.1.0
+  google_mobile_ads: ^5.1.0
+  flutter_svg: ^2.0.10+1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/lumina-app-icon.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/sounds/
+    - assets/font/
+    - assets/animatedIcons/
+
+  fonts:
+    - family: SuperAdorable
+      fonts:
+        - asset: assets/font/super_adorable.ttf
